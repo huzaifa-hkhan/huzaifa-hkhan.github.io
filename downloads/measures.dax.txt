@@ -1,0 +1,22 @@
+// Create under Reviews
+Total Reviews = COUNTROWS(Reviews)
+Completed Reviews = CALCULATE([Total Reviews], Reviews[Status] = "Completed")
+Review Completion Rate = DIVIDE([Completed Reviews], [Total Reviews])
+Readiness Holds = CALCULATE([Total Reviews], Reviews[Ready] = "Hold")
+On-time Reviews = CALCULATE([Total Reviews], Reviews[On time] = "On time")
+On-time Rate = DIVIDE([On-time Reviews], [Completed Reviews])
+Pending Reports = CALCULATE([Total Reviews], Reviews[Report] = "Pending")
+
+// Create under Issues
+Total Issues = COUNTROWS(Issues)
+Open Issues = CALCULATE([Total Issues], Issues[Status] <> "Closed")
+High Severity Open Issues = CALCULATE([Total Issues], Issues[Status] <> "Closed", Issues[Severity] = "High")
+Ready for Retest = CALCULATE([Total Issues], Issues[Status] = "Ready for retest")
+Closed Issues = CALCULATE([Total Issues], Issues[Status] = "Closed")
+
+// Create under ProjectTasks
+Total Tasks = COUNTROWS(ProjectTasks)
+Completed Tasks = CALCULATE([Total Tasks], ProjectTasks[Status] = "Complete")
+Task Completion Rate = DIVIDE([Completed Tasks], [Total Tasks])
+Overdue Tasks = CALCULATE([Total Tasks], ProjectTasks[Overdue] = "Yes")
+Blocked Tasks = CALCULATE([Total Tasks], ProjectTasks[Status] = "Blocked")

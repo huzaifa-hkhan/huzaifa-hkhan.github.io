@@ -1,0 +1,52 @@
+POWER BI PORTFOLIO BUILD PACK
+Huzaifa Hasan Khan
+Fictional practice dataset | Reporting snapshot: 30 November 2026
+
+This package is not a native .pbix report. It provides prepared source data,
+DAX measures, a report theme, and a suggested layout for creating an
+editable Power BI Desktop report. The online dashboard is an independent
+web demonstration of the same dataset.
+
+1. Extract the ZIP and open Power BI Desktop on Windows.
+2. Select Home > Get data > Text/CSV. Import reviews.csv, issues.csv,
+   and project_tasks.csv. In Transform Data, name the queries Reviews,
+   Issues and ProjectTasks.
+3. Set Scheduled date, Completed date, Opened date, Retest target,
+   Retest completed, Planned start, Planned due and Actual completion
+   to Date. Keep identifiers as Text, status fields as Text, Progress %
+   as Whole Number (0-100). Blank dates remain null.
+4. Create a one-to-many relationship from Reviews[Review ID] to
+   Issues[Review ID], single direction. ProjectTasks is a separate
+   practice case study and needs no relationship.
+5. Under View > Themes > Browse for themes, select portfolio_theme.json.
+6. In Report view create the measures in measures.dax.txt using New
+   measure one at a time; make each measure under its indicated table.
+7. Build two report pages:
+
+   Software review operations
+   Cards: Total Reviews, Completed Reviews, Readiness Holds,
+   Open Issues, On-time Rate (format as %).
+   Stacked column chart: Workstream on axis, Status in legend,
+   Total Reviews as value. Slicers: Team, Workstream, Review type.
+   Bar chart: Issues[Severity] on axis, Open Issues as value.
+   Table: Review ID, Task, Scheduled date, Ready, Status, Report.
+   Table: Issue ID, Severity, Retest target, Status, Next action.
+
+   Project delivery
+   Cards: Total Tasks, Completed Tasks, Task Completion Rate,
+   Overdue Tasks (format rate as %).
+   Stacked column chart: Initiative on axis, Status in legend,
+   Total Tasks as value. Slicers: Initiative, Owner, Priority.
+   Table: Task ID, Initiative, Task, Owner, Planned due, Status,
+   Progress %, Overdue.
+
+8. Confirm all-filter headline totals: 60 reviews, 42 completed,
+   7 readiness holds, 13 open issues (including 7 ready for retest),
+   on-time rate = 26/42 = 61.9%, 48 tasks, 28 complete, 11 overdue.
+9. Save your report as .pbix when you are satisfied with the visuals.
+   A local report can be shared as a file. Publishing through the Power
+   BI service depends on Microsoft account type, licensing and tenant
+   settings.
+
+All names, dates, teams, tasks and metrics in the case-study datasets are
+fictional. No past or current employer or client data are represented.

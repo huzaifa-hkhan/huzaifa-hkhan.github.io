@@ -1,0 +1,33 @@
+﻿Issue ID,Review ID,Workstream,Issue category,Severity,Assigned team,Opened date,Retest target,Retest completed,Status,Next action
+ISS-001,REV-002,Booking,Focus order,High,Europe,2026-10-09,2026-10-23,2026-10-22,Closed,Archive evidence
+ISS-002,REV-003,Account,Keyboard access,Medium,North America,2026-10-13,2026-10-27,2026-10-27,Closed,Archive evidence
+ISS-003,REV-004,Search,Screen reader label,Low,North America,2026-10-17,2026-10-24,2026-10-24,Closed,Archive evidence
+ISS-004,REV-006,Checkout,Error message,Medium,Europe,2026-10-24,2026-11-07,2026-11-07,Closed,Archive evidence
+ISS-005,REV-007,Booking,Dialog focus,High,North America,2026-10-29,2026-11-08,2026-11-08,Closed,Archive evidence
+ISS-006,REV-008,Account,Status announcement,Low,North America,2026-11-02,2026-11-17,2026-11-17,Closed,Archive evidence
+ISS-007,REV-010,Settings,Form validation,Medium,Europe,2026-11-10,2026-11-21,2026-11-20,Closed,Archive evidence
+ISS-008,REV-011,Checkout,Focus order,High,North America,2026-11-15,2026-11-26,2026-11-26,Closed,Archive evidence
+ISS-009,REV-012,Booking,Keyboard access,Medium,North America,2026-11-20,2026-11-27,2026-11-27,Closed,Archive evidence
+ISS-010,REV-014,Search,Screen reader label,Low,Europe,2026-11-27,2026-12-08,2026-11-30,Closed,Archive evidence
+ISS-011,REV-015,Settings,Error message,Medium,North America,2026-10-07,2026-10-20,2026-10-20,Closed,Archive evidence
+ISS-012,REV-016,Checkout,Dialog focus,High,North America,2026-10-09,2026-10-23,2026-10-23,Closed,Archive evidence
+ISS-013,REV-018,Account,Status announcement,Low,Europe,2026-10-18,2026-10-25,2026-10-25,Closed,Archive evidence
+ISS-014,REV-019,Search,Form validation,Medium,North America,2026-10-25,2026-11-03,2026-11-02,Closed,Archive evidence
+ISS-015,REV-020,Settings,Focus order,High,North America,2026-10-27,2026-11-08,2026-11-08,Closed,Archive evidence
+ISS-016,REV-022,Booking,Keyboard access,Medium,Europe,2026-11-04,2026-11-13,2026-11-13,Closed,Archive evidence
+ISS-017,REV-023,Account,Screen reader label,Low,North America,2026-11-06,2026-11-14,2026-11-16,Closed,Archive evidence
+ISS-018,REV-024,Search,Error message,Medium,North America,2026-11-14,2026-11-29,2026-11-30,Closed,Archive evidence
+ISS-019,REV-026,Checkout,Dialog focus,High,Europe,2026-11-20,2026-12-05,2026-11-30,Closed,Archive evidence
+ISS-020,REV-027,Booking,Status announcement,Low,North America,2026-11-25,2026-12-04,,Ready for retest,Confirm build and retest
+ISS-021,REV-028,Account,Form validation,Medium,North America,2026-10-06,2026-12-05,,Ready for retest,Confirm build and retest
+ISS-022,REV-030,Settings,Focus order,High,Europe,2026-10-15,2026-12-06,,Ready for retest,Confirm build and retest
+ISS-023,REV-031,Checkout,Keyboard access,Medium,North America,2026-10-16,2026-12-07,,Ready for retest,Confirm build and retest
+ISS-024,REV-032,Booking,Screen reader label,Low,North America,2026-10-23,2026-12-08,,Ready for retest,Confirm build and retest
+ISS-025,REV-034,Search,Error message,Medium,Europe,2026-10-29,2026-12-01,,Ready for retest,Confirm build and retest
+ISS-026,REV-035,Settings,Dialog focus,High,North America,2026-11-04,2026-12-02,,Ready for retest,Confirm build and retest
+ISS-027,REV-036,Checkout,Status announcement,Low,North America,2026-11-06,2026-11-12,,Open,Follow up on fix
+ISS-028,REV-038,Account,Form validation,Medium,Europe,2026-11-14,2026-11-23,,Open,Follow up on fix
+ISS-029,REV-039,Search,Focus order,High,North America,2026-11-18,2026-12-04,,Open,Follow up on fix
+ISS-030,REV-040,Settings,Keyboard access,Medium,North America,2026-11-19,2026-11-27,,Open,Follow up on fix
+ISS-031,REV-042,Booking,Screen reader label,Low,Europe,2026-10-07,2026-10-21,,Open,Follow up on fix
+ISS-032,REV-002,Booking,Error message,Medium,Europe,2026-10-09,2026-10-16,,Open,Follow up on fix

@@ -1,0 +1,61 @@
+﻿Review ID,Workstream,Review type,Task,Team,Scheduled date,Build,Test account,Status,Completed date,Report,Ready,On time,Period
+REV-001,Checkout,Retest,Apply a voucher,Europe,2026-10-05,v2.1.0,Ready,Completed,2026-10-07,Pending,Ready,Late,2026-10
+REV-002,Booking,Initial,Cancel appointment,Europe,2026-10-09,v2.1.1,Ready,Completed,2026-10-09,Sent,Ready,On time,2026-10
+REV-003,Account,Initial,Reset password,North America,2026-10-13,v2.1.2,Ready,Completed,2026-10-13,Sent,Ready,On time,2026-10
+REV-004,Search,Initial,Filter results,North America,2026-10-16,v2.1.3,Ready,Completed,2026-10-17,Sent,Ready,Late,2026-10
+REV-005,Settings,Retest,Change preferences,Europe,2026-10-21,v2.1.4,Ready,Completed,2026-10-22,Sent,Ready,Late,2026-10
+REV-006,Checkout,Initial,Apply a voucher,Europe,2026-10-23,v2.1.5,Ready,Completed,2026-10-24,Sent,Ready,Late,2026-10
+REV-007,Booking,Initial,Cancel appointment,North America,2026-10-29,v2.1.6,Ready,Completed,2026-10-29,Sent,Ready,On time,2026-10
+REV-008,Account,Initial,Reset password,North America,2026-11-02,v2.1.0,Ready,Completed,2026-11-02,Sent,Ready,On time,2026-11
+REV-009,Search,Retest,Filter results,Europe,2026-11-06,v2.1.1,Ready,Completed,2026-11-05,Sent,Ready,On time,2026-11
+REV-010,Settings,Initial,Change preferences,Europe,2026-11-10,v2.1.2,Ready,Completed,2026-11-10,Sent,Ready,On time,2026-11
+REV-011,Checkout,Initial,Complete purchase,North America,2026-11-13,v2.1.3,Ready,Completed,2026-11-15,Sent,Ready,Late,2026-11
+REV-012,Booking,Initial,Cancel appointment,North America,2026-11-18,v2.1.4,Ready,Completed,2026-11-20,Sent,Ready,Late,2026-11
+REV-013,Account,Retest,Change email address,Europe,2026-11-20,v2.1.5,Ready,Completed,2026-11-20,Sent,Ready,On time,2026-11
+REV-014,Search,Initial,Filter results,Europe,2026-11-26,v2.1.6,Ready,Completed,2026-11-27,Pending,Ready,Late,2026-11
+REV-015,Settings,Initial,Update notifications,North America,2026-10-07,v2.1.0,Ready,Completed,2026-10-07,Sent,Ready,On time,2026-10
+REV-016,Checkout,Initial,Update payment method,North America,2026-10-09,v2.2.1,Ready,Completed,2026-10-09,Sent,Ready,On time,2026-10
+REV-017,Booking,Retest,Select time slot,Europe,2026-10-15,v2.2.2,Ready,Completed,2026-10-14,Sent,Ready,On time,2026-10
+REV-018,Account,Initial,Reset password,Europe,2026-10-19,v2.2.3,Ready,Completed,2026-10-18,Sent,Ready,On time,2026-10
+REV-019,Search,Initial,Navigate results list,North America,2026-10-23,v2.2.4,Ready,Completed,2026-10-25,Sent,Ready,Late,2026-10
+REV-020,Settings,Initial,Update notifications,North America,2026-10-27,v2.2.5,Ready,Completed,2026-10-27,Sent,Ready,On time,2026-10
+REV-021,Checkout,Retest,Complete purchase,Europe,2026-10-30,v2.2.6,Ready,Completed,2026-10-30,Sent,Ready,On time,2026-10
+REV-022,Booking,Initial,Cancel appointment,Europe,2026-11-04,v2.2.0,Ready,Completed,2026-11-04,Sent,Ready,On time,2026-11
+REV-023,Account,Initial,Change email address,North America,2026-11-06,v2.2.1,Ready,Completed,2026-11-06,Sent,Ready,On time,2026-11
+REV-024,Search,Initial,Navigate results list,North America,2026-11-12,v2.2.2,Ready,Completed,2026-11-14,Sent,Ready,Late,2026-11
+REV-025,Settings,Retest,Manage privacy settings,Europe,2026-11-16,v2.2.3,Ready,Completed,2026-11-16,Sent,Ready,On time,2026-11
+REV-026,Checkout,Initial,Apply a voucher,Europe,2026-11-20,v2.2.4,Ready,Completed,2026-11-20,Sent,Ready,On time,2026-11
+REV-027,Booking,Initial,Select time slot,North America,2026-11-24,v2.2.5,Ready,Completed,2026-11-25,Pending,Ready,Late,2026-11
+REV-028,Account,Initial,Update profile,North America,2026-10-05,v2.2.6,Ready,Completed,2026-10-06,Sent,Ready,Late,2026-10
+REV-029,Search,Retest,Filter results,Europe,2026-10-09,v2.2.0,Ready,Completed,2026-10-08,Sent,Ready,On time,2026-10
+REV-030,Settings,Initial,Manage privacy settings,Europe,2026-10-13,v2.2.1,Ready,Completed,2026-10-15,Sent,Ready,Late,2026-10
+REV-031,Checkout,Initial,Update payment method,North America,2026-10-16,v2.3.2,Ready,Completed,2026-10-16,Sent,Ready,On time,2026-10
+REV-032,Booking,Initial,Select time slot,North America,2026-10-21,v2.3.3,Ready,Completed,2026-10-23,Sent,Ready,Late,2026-10
+REV-033,Account,Retest,Reset password,Europe,2026-10-23,v2.3.4,Ready,Completed,2026-10-23,Sent,Ready,On time,2026-10
+REV-034,Search,Initial,Filter results,Europe,2026-10-29,v2.3.5,Ready,Completed,2026-10-29,Sent,Ready,On time,2026-10
+REV-035,Settings,Initial,Update notifications,North America,2026-11-02,v2.3.6,Ready,Completed,2026-11-04,Sent,Ready,Late,2026-11
+REV-036,Checkout,Initial,Complete purchase,North America,2026-11-06,v2.3.0,Ready,Completed,2026-11-06,Sent,Ready,On time,2026-11
+REV-037,Booking,Retest,Change appointment,Europe,2026-11-10,v2.3.1,Ready,Completed,2026-11-12,Sent,Ready,Late,2026-11
+REV-038,Account,Initial,Reset password,Europe,2026-11-13,v2.3.2,Ready,Completed,2026-11-14,Sent,Ready,Late,2026-11
+REV-039,Search,Initial,Navigate results list,North America,2026-11-18,v2.3.3,Ready,Completed,2026-11-18,Sent,Ready,On time,2026-11
+REV-040,Settings,Initial,Update notifications,North America,2026-11-20,v2.3.4,Ready,Completed,2026-11-19,Pending,Ready,On time,2026-11
+REV-041,Checkout,Retest,Complete purchase,Europe,2026-11-26,v2.3.5,Ready,Completed,2026-11-26,Sent,Ready,On time,2026-11
+REV-042,Booking,Initial,Select time slot,Europe,2026-10-07,v2.3.6,Ready,Completed,2026-10-07,Sent,Ready,On time,2026-10
+REV-043,Account,Initial,Reset password,North America,2026-12-01,v2.5.0,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-044,Search,Initial,Filter results,North America,2026-12-02,v2.5.1,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-045,Settings,Retest,Manage privacy settings,Europe,2026-12-03,v2.5.2,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-046,Checkout,Initial,Update payment method,Europe,2026-12-04,v2.5.3,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-047,Booking,Initial,Select time slot,North America,2026-12-05,v2.5.4,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-048,Account,Initial,Change email address,North America,2026-12-06,v2.5.5,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-049,Search,Retest,Navigate results list,Europe,2026-12-07,v2.5.6,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-050,Settings,Initial,Update notifications,Europe,2026-12-08,v2.5.0,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-051,Checkout,Initial,Apply a voucher,North America,2026-12-09,v2.5.1,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-052,Booking,Initial,Cancel appointment,North America,2026-12-10,v2.5.2,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-053,Account,Retest,Update profile,Europe,2026-12-01,v2.5.3,Ready,Scheduled,,Not due,Ready,,2026-12
+REV-054,Search,Initial,,Europe,2026-11-27,v2.5.4,Ready,Blocked,,Not due,Hold,,2026-11
+REV-055,Settings,Initial,Update notifications,North America,2026-11-28,,Ready,Blocked,,Not due,Hold,,2026-11
+REV-056,Checkout,Initial,Complete purchase,North America,2026-11-29,v2.5.6,Missing,Blocked,,Not due,Hold,,2026-11
+REV-057,Booking,Retest,,Europe,2026-11-30,v2.5.0,Ready,Blocked,,Not due,Hold,,2026-11
+REV-058,Account,Initial,Change email address,Europe,2026-12-01,,Ready,Blocked,,Not due,Hold,,2026-12
+REV-059,Search,Initial,Filter results,North America,2026-12-02,v2.5.2,Missing,Blocked,,Not due,Hold,,2026-12
+REV-060,Settings,Initial,,North America,2026-12-03,v2.5.3,Ready,Blocked,,Not due,Hold,,2026-12

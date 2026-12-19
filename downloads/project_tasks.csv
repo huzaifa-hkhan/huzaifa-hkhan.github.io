@@ -1,0 +1,49 @@
+﻿Task ID,Initiative,Task,Owner,Planned start,Planned due,Status,Progress %,Actual completion,Priority,Overdue,Variance days
+TSK-001,Website refresh,Requirements: website refresh,Project lead,2026-10-05,2026-10-13,Complete,100,2026-10-16,High,No,3
+TSK-002,Customer onboarding,Requirements: customer onboarding,Operations,2026-10-06,2026-10-11,Complete,100,2026-10-10,Medium,No,-1
+TSK-003,Document migration,Requirements: document migration,Technical team,2026-10-07,2026-10-19,Complete,100,2026-10-20,Low,No,1
+TSK-004,Operations reporting,Requirements: operations reporting,Quality team,2026-10-08,2026-10-18,Complete,100,2026-10-18,High,No,0
+TSK-005,Knowledge base,Requirements: knowledge base,Reporting team,2026-10-05,2026-10-16,Complete,100,2026-10-17,Medium,No,1
+TSK-006,Service rollout,Requirements: service rollout,Delivery team,2026-10-06,2026-10-12,Complete,100,2026-10-10,Low,No,-2
+TSK-007,Website refresh,Planning: website refresh,Project lead,2026-10-14,2026-10-23,Complete,100,2026-10-24,High,No,1
+TSK-008,Customer onboarding,Planning: customer onboarding,Operations,2026-10-15,2026-10-25,Complete,100,2026-10-28,Medium,No,3
+TSK-009,Document migration,Planning: document migration,Technical team,2026-10-12,2026-10-20,Complete,100,2026-10-19,Low,No,-1
+TSK-010,Operations reporting,Planning: operations reporting,Quality team,2026-10-13,2026-10-24,Complete,100,2026-10-24,High,No,0
+TSK-011,Knowledge base,Planning: knowledge base,Reporting team,2026-10-14,2026-10-22,Complete,100,2026-10-22,Medium,No,0
+TSK-012,Service rollout,Planning: service rollout,Delivery team,2026-10-15,2026-10-20,Complete,100,2026-10-19,Low,No,-1
+TSK-013,Website refresh,Execution: website refresh,Project lead,2026-10-19,2026-10-31,Complete,100,2026-10-30,High,No,-1
+TSK-014,Customer onboarding,Execution: customer onboarding,Operations,2026-10-20,2026-10-26,Complete,100,2026-10-29,Medium,No,3
+TSK-015,Document migration,Execution: document migration,Technical team,2026-10-21,2026-11-02,Complete,100,2026-11-05,Low,No,3
+TSK-016,Operations reporting,Execution: operations reporting,Quality team,2026-10-22,2026-10-27,Complete,100,2026-10-30,High,No,3
+TSK-017,Knowledge base,Execution: knowledge base,Reporting team,2026-10-19,2026-10-30,Complete,100,2026-10-30,Medium,No,0
+TSK-018,Service rollout,Execution: service rollout,Delivery team,2026-10-20,2026-10-28,Complete,100,2026-10-28,Low,No,0
+TSK-019,Website refresh,Internal review: website refresh,Project lead,2026-10-28,2026-11-07,Complete,100,2026-11-08,High,No,1
+TSK-020,Customer onboarding,Internal review: customer onboarding,Operations,2026-10-29,2026-11-06,Complete,100,2026-11-07,Medium,No,1
+TSK-021,Document migration,Internal review: document migration,Technical team,2026-10-26,2026-11-01,Complete,100,2026-11-01,Low,No,0
+TSK-022,Operations reporting,Internal review: operations reporting,Quality team,2026-10-27,2026-11-03,Complete,100,2026-11-03,High,No,0
+TSK-023,Knowledge base,Internal review: knowledge base,Reporting team,2026-10-28,2026-11-07,Complete,100,2026-11-05,Medium,No,-2
+TSK-024,Service rollout,Internal review: service rollout,Delivery team,2026-10-29,2026-11-05,Complete,100,2026-11-03,Low,No,-2
+TSK-025,Website refresh,Acceptance: website refresh,Project lead,2026-11-02,2026-11-07,Complete,100,2026-11-06,High,No,-1
+TSK-026,Customer onboarding,Acceptance: customer onboarding,Operations,2026-11-03,2026-11-09,Complete,100,2026-11-12,Medium,No,3
+TSK-027,Document migration,Acceptance: document migration,Technical team,2026-11-04,2026-11-15,Complete,100,2026-11-14,Low,No,-1
+TSK-028,Operations reporting,Acceptance: operations reporting,Quality team,2026-11-05,2026-11-13,Complete,100,2026-11-14,High,No,1
+TSK-029,Knowledge base,Acceptance: knowledge base,Reporting team,2026-11-02,2026-11-09,In progress,85,,Medium,Yes,
+TSK-030,Service rollout,Acceptance: service rollout,Delivery team,2026-11-03,2026-11-12,In progress,45,,Low,Yes,
+TSK-031,Website refresh,Handover: website refresh,Project lead,2026-11-11,2026-12-06,In progress,85,,High,No,
+TSK-032,Customer onboarding,Handover: customer onboarding,Operations,2026-11-12,2026-11-20,In progress,85,,Medium,Yes,
+TSK-033,Document migration,Handover: document migration,Technical team,2026-11-09,2026-11-18,In progress,30,,Low,Yes,
+TSK-034,Operations reporting,Handover: operations reporting,Quality team,2026-11-10,2026-12-09,In progress,45,,High,No,
+TSK-035,Knowledge base,Handover: knowledge base,Reporting team,2026-11-11,2026-11-21,In progress,60,,Medium,Yes,
+TSK-036,Service rollout,Handover: service rollout,Delivery team,2026-11-12,2026-11-20,In progress,30,,Low,Yes,
+TSK-037,Website refresh,Requirements: website refresh,Project lead,2026-11-16,2026-12-03,In progress,75,,High,No,
+TSK-038,Customer onboarding,Requirements: customer onboarding,Operations,2026-11-17,2026-11-29,In progress,45,,Medium,Yes,
+TSK-039,Document migration,Requirements: document migration,Technical team,2026-11-18,2026-11-29,In progress,30,,Low,Yes,
+TSK-040,Operations reporting,Requirements: operations reporting,Quality team,2026-11-19,2026-11-24,Blocked,40,,High,Yes,
+TSK-041,Knowledge base,Requirements: knowledge base,Reporting team,2026-11-16,2026-11-24,Blocked,20,,Medium,Yes,
+TSK-042,Service rollout,Requirements: service rollout,Delivery team,2026-11-17,2026-11-25,Blocked,40,,Low,Yes,
+TSK-043,Website refresh,Planning: website refresh,Project lead,2026-11-25,2026-12-05,Blocked,40,,High,No,
+TSK-044,Customer onboarding,Planning: customer onboarding,Operations,2026-11-26,2026-12-10,Not started,0,,Medium,No,
+TSK-045,Document migration,Planning: document migration,Technical team,2026-11-23,2026-12-11,Not started,0,,Low,No,
+TSK-046,Operations reporting,Planning: operations reporting,Quality team,2026-11-24,2026-12-05,Not started,0,,High,No,
+TSK-047,Knowledge base,Planning: knowledge base,Reporting team,2026-11-25,2026-12-04,Not started,0,,Medium,No,
+TSK-048,Service rollout,Planning: service rollout,Delivery team,2026-11-26,2026-12-05,Not started,0,,Low,No,
